@@ -212,16 +212,11 @@ Key takeaways:
 
 # Media
 
-Add project photos and videos here.
-
-Example:
-
-images/robot_internal.jpg
-images/robot_top.jpg
-
-Demo video:
-
-videos/demo.mp4
+###  Internal View
+![Battlebot internal](images/battlebot_internal.jpeg)
+---
+###  External View
+![Battlebot internal](images/battlebot_top.jpeg)
 
 ---
 
@@ -237,6 +232,6 @@ videos/demo.mp4
 ---
 
 # Author
-**Nisarg Vyas**
-B.Tech Computer Science and Engineering
+**Nisarg Vyas**  
+B.Tech Computer Science and Engineering  
 IIIT Vadodara (IIITV-ICD)
